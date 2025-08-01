@@ -1,0 +1,10 @@
+.custom-button {
+    background-color: #a92d2d !important;
+    color: white !important;
+    border-color: #a72828 !important;
+}
+
+.custom-button:hover {
+    background-color: #e1db25 !important;
+    border-color: #fbff00 !important;
+}

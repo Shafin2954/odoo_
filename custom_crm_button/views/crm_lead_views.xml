@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="crm_lead_view_form_inherit_custom" model="ir.ui.view">
+        <field name="name">crm.lead.view.form.inherit.custom</field>
+        <field name="model">crm.lead</field>
+        <field name="inherit_id" ref="crm.crm_lead_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//button[@name='199']" position="after">
+                <button name="action_ninn_button" 
+                    type="object"
+                    string="Button00"
+                    class="custom-button btn"
+                    title="Action"
+                    data-hotkey="n"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>
